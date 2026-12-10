@@ -12,9 +12,9 @@ sidebar:
 
 # SNU Business School
 
-+ **AI and Strategic Management**, *Instructor* (<a href="https://forms.gle/XyaM7Aec71Brkzqn9">UG</a>, <a href="https://docs.google.com/forms/d/e/1FAIpQLSfbQL44iD1-wlQKy3agNcBDRsv1hfszHIazBRK_JrAGLHa-pQ/viewform?usp=dialog">MBA</a>, E-MBA)
++ **AI and Strategic Management**, *Instructor* (<a href="">UG</a>, <a href="">MBA</a>, E-MBA)
 
-+ **Strategic Management**, *Instructor* (<a href="https://forms.gle/HKsB1j42YGQcjeqc6">UG</a>)
++ **Strategic Management**, *Instructor* (<a href="">UG</a>)
   
 + **Research Methods in Strategic Management**, *Co-instructor* (MS/PhD)
 
